@@ -1,0 +1,48 @@
+                                          Smart Classroom and Timetable Scheduler
+
+Overview
+
+Smart Classroom and Timetable Scheduler is a web-based application designed to automate classroom allocation and timetable generation for educational institutions. The system helps administrators create conflict-free schedules by considering faculty availability, classroom capacity, subjects, and student batches.
+
+Features
+
+- Automatic timetable generation
+- Classroom allocation management
+- Faculty schedule management
+- Conflict detection and prevention
+- User-friendly dashboard
+- Efficient resource utilization
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Java / Spring Boot
+- MySQL
+
+Objectives
+
+- Reduce manual scheduling efforts
+- Avoid timetable conflicts
+- Improve classroom utilization
+- Manage faculty and student schedules efficiently
+- Provide a centralized scheduling system
+
+Benefits
+
+- Saves time for administrators
+- Generates accurate timetables
+- Improves academic planning
+- Enhances classroom management
+
+Future Enhancements
+
+- AI-based timetable optimization
+- Mobile application support
+- Attendance integration
+- Notification system
+
+Conclusion
+
+The Smart Classroom and Timetable Scheduler provides an efficient solution for managing academic schedules and classroom resources, ensuring smooth operation within educational institutions.
